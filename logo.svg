@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Nekemte Health Science College logo</title>
+  <desc id="desc">A shield logo with a medical cross and NHSC initials.</desc>
+  <defs>
+    <linearGradient id="shield" x1="10" x2="86" y1="10" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#198f8a"/>
+      <stop offset="1" stop-color="#063970"/>
+    </linearGradient>
+  </defs>
+  <path fill="#ffffff" d="M48 3 86 17v30c0 23.8-15.2 38.8-38 46C25.2 85.8 10 70.8 10 47V17L48 3Z"/>
+  <path fill="url(#shield)" d="M48 9 80 21v26c0 19.8-12.2 33.2-32 39.5C28.2 80.2 16 66.8 16 47V21L48 9Z"/>
+  <path fill="#e6b34d" d="M43 25h10v15h15v10H53v15H43V50H28V40h15V25Z"/>
+  <text x="48" y="77" fill="#ffffff" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">NHSC</text>
+</svg>
